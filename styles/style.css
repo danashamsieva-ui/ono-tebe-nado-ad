@@ -1,1 +1,148 @@
 /* место для вашего кода */
+.header {
+    display: grid;
+    grid-template-columns: 1fr min-content 1fr;
+    align-items: center;
+    padding: 108px 8px;
+}
+
+.header_links-list {
+    display: flex;
+    gap: 26px;
+    list-style: circle;    
+}
+
+.header_links-list-item_no-bullit {
+    list-style: none;
+}
+
+.header_logo {
+    display: flex;
+    width: 148px;
+    height: 105px;
+}
+
+.header_logo_image {
+    width: 100%;
+    height: 100%;
+}
+
+.address {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 240px;
+    justify-self: end;
+
+}
+
+.cover {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 757px;
+    padding: 165px 50px 50px;
+    background-image: url("../images/cover.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6); 
+    z-index: 1;
+}
+
+.cover_title,
+.cover_description {
+  position: relative;
+  z-index: 2;
+}
+
+.cover_title {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    font-size: 100px;
+    font-weight: bold;
+    line-height: 1.15;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+
+.aligned-text_left,
+.aligned-text_center,
+.aligned-text_right {
+    display: block;
+}
+
+.aligned-text_left {
+    text-align: left;
+}
+
+.aligned-text_center {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.aligned-text_right {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.cover_description {
+    display: flex;
+    font-size: 22px;
+    font-weight: 400px;
+    text-transform: uppercase;
+    color: white;
+    justify-content: space-between;
+}
+
+.cover_description-text {
+    word-spacing: 0.9em;
+}
+
+.bet-button {
+    border: 1px solid;
+    background-color: transparent;
+    padding: 11.5px 31.5px;
+}
+
+.lots_card-list {
+    display: flex;
+    margin: 24px;
+    list-style: none;
+    gap: 25px;
+}
+
+.lots_card-list-item {
+    width: 334px;
+    min-height: 596px;
+}
+
+.card-link,
+.card {
+    height: 100%;
+}
+
+.card {
+    display: flex;
+    
+    background-size: cover;
+    background-position: center;
+}
+
+.card_type_film {
+    background-image: url("../images/card-lot-01.jpg");
+}
+
+.card_type_book {
+    background-image: url("../images/card-lot-02.jpg");
+}
+
+.card_type_picture {
+    background-image: url("../images/card-lot-03.jpg");
+}
