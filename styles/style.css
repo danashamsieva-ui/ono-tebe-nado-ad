@@ -9,11 +9,21 @@
 .header_links-list {
     display: flex;
     gap: 26px;
-    list-style: circle;    
+    list-style: circle;
 }
 
 .header_links-list-item_no-bullit {
     list-style: none;
+}
+
+.header_link {
+    text-decoration: none;
+    border-bottom: 1px solid;
+}
+
+.header_link_active {
+    text-decoration: none;
+    border-bottom: none;
 }
 
 .header_logo {
@@ -28,12 +38,17 @@
 }
 
 .address {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    max-width: 240px;
-    justify-self: end;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 240px;
+  justify-self: end;
+}
 
+.address a {
+  text-decoration-skip-ink: none;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
 }
 
 .cover {
