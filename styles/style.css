@@ -261,6 +261,13 @@
     display: inline-block;
     text-decoration: none;
     text-align: center;
+    text-decoration: none;
+    border-bottom: 1px solid;
+}
+
+.footer__menu-link_active {
+    text-decoration: none;
+    border-bottom: none;
 }
 
 .footer__social-list {
