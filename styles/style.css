@@ -19,8 +19,9 @@
 }
 
 .header_link {
-    text-decoration: none;
-    border-bottom: 1px solid;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
 }
 
 .header_link_active {
@@ -126,7 +127,7 @@
 }
 
 .cover_description-text {
-    word-spacing: 0.9em;
+    word-spacing: 18px;
 }
 
 .bet-button {
@@ -138,7 +139,7 @@
 }
 
 .lots {
-    margin: 0 24px 120px;
+    margin: 0 24px 146px;
     text-decoration: none;
 }
 
@@ -258,6 +259,7 @@
     gap: 24px;
     line-height: 24px;
     font-size: 20px;
+    padding-right: 5px;
 }
 
 .footer {
@@ -277,9 +279,10 @@
 
 .footer__menu-link {
     display: inline-block;
-    text-decoration: none;
     text-align: center;
-    border-bottom: 1px solid;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
 }
 
 .footer__menu-link_active {
